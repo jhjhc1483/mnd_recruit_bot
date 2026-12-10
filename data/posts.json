@@ -1,9 +1,130 @@
 {
-  "updated_at": "2026-12-09 04:35:44",
+  "updated_at": "2026-12-10 08:44:10",
   "total_count": 25,
   "mnd_count": 15,
   "army_count": 10,
   "posts": [
+    {
+      "id": "mnd-7807",
+      "category": "국방부",
+      "category_code": "mnd",
+      "num": "7807",
+      "title": "'26년 후반기(2차) 국군체육부대 주관 공무직근로자 채용 최종합격자 공고 및 서류 제출 안내",
+      "author": "정효진",
+      "date": "2026-12-10",
+      "views": "45",
+      "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14161035/artclView.do"
+    },
+    {
+      "id": "mnd-7806",
+      "category": "국방부",
+      "category_code": "mnd",
+      "num": "7806",
+      "title": "'26년 후반기(2차) 국군체육부대 주관 한시임기제 군무원 채용 최종합격자 공고 및 서류 제출 안내",
+      "author": "정효진",
+      "date": "2026-12-10",
+      "views": "28",
+      "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14161019/artclView.do"
+    },
+    {
+      "id": "army-384",
+      "category": "육군",
+      "category_code": "army",
+      "num": "384",
+      "title": "26-4기 예비역의 현역 재임용 서류전형 결과 공고문",
+      "author": "육군관리자",
+      "date": "2026-12-10",
+      "views": "89",
+      "link": "https://www.army.mil.kr/bbs/army/1/6678/artclView.do"
+    },
+    {
+      "id": "army-383",
+      "category": "육군",
+      "category_code": "army",
+      "num": "383",
+      "title": "2작사(32,50,53사단) 한시임기제군무원 채용공고 제26-4호",
+      "author": "육군관리자",
+      "date": "2026-12-10",
+      "views": "95",
+      "link": "https://www.army.mil.kr/bbs/army/1/6677/artclView.do"
+    },
+    {
+      "id": "army-382",
+      "category": "육군",
+      "category_code": "army",
+      "num": "382",
+      "title": "2026년 수시 3차 전문군무경력관 및 일반임기제군무원 채용 공고",
+      "author": "육군관리자",
+      "date": "2026-12-10",
+      "views": "243",
+      "link": "https://www.army.mil.kr/bbs/army/1/6676/artclView.do"
+    },
+    {
+      "id": "army-381",
+      "category": "육군",
+      "category_code": "army",
+      "num": "381",
+      "title": "밀리패스 홍보 포스터",
+      "author": "육군관리자",
+      "date": "2026-12-10",
+      "views": "54",
+      "link": "https://www.army.mil.kr/bbs/army/1/6675/artclView.do"
+    },
+    {
+      "id": "army-380",
+      "category": "육군",
+      "category_code": "army",
+      "num": "380",
+      "title": "26년 민간부사관(남·여군) 3기 최종합격자 안내",
+      "author": "육군관리자",
+      "date": "2026-12-10",
+      "views": "42",
+      "link": "https://www.army.mil.kr/bbs/army/1/6674/artclView.do"
+    },
+    {
+      "id": "army-379",
+      "category": "육군",
+      "category_code": "army",
+      "num": "379",
+      "title": "'26-2 기 임관시 장기복무 부사관 최종합격자 안내",
+      "author": "육군관리자",
+      "date": "2026-12-10",
+      "views": "42",
+      "link": "https://www.army.mil.kr/bbs/army/1/6673/artclView.do"
+    },
+    {
+      "id": "army-378",
+      "category": "육군",
+      "category_code": "army",
+      "num": "378",
+      "title": "27-1기 민간부사관(남여) 모집 공고",
+      "author": "육군관리자",
+      "date": "2026-12-10",
+      "views": "40",
+      "link": "https://www.army.mil.kr/bbs/army/1/6672/artclView.do"
+    },
+    {
+      "id": "army-377",
+      "category": "육군",
+      "category_code": "army",
+      "num": "377",
+      "title": "2026년 후반기 육군 일반군무원 경력경쟁채용 면접시험 계획 공고",
+      "author": "육군관리자",
+      "date": "2026-12-10",
+      "views": "35",
+      "link": "https://www.army.mil.kr/bbs/army/1/6671/artclView.do"
+    },
+    {
+      "id": "mnd-7805",
+      "category": "국방부",
+      "category_code": "mnd",
+      "num": "7805",
+      "title": "'27년 합참 선임관찰관 공석 직위 위촉 계획(공지)",
+      "author": "노성재",
+      "date": "2026-12-09",
+      "views": "100",
+      "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14160063/artclView.do"
+    },
     {
       "id": "mnd-7804",
       "category": "국방부",
@@ -12,7 +133,7 @@
       "title": "'26년 후반기(3차) 국방부 주관 일반임기제군무원 채용 면접시험 합격자 공고 및 서류 제출 안내",
       "author": "주현영",
       "date": "2026-12-08",
-      "views": "160",
+      "views": "264",
       "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14159184/artclView.do"
     },
     {
@@ -23,7 +144,7 @@
       "title": "'26년 후반기(2차) 국방부 주관 전문군무경력관 및 일반임기제군무원 채용(재공고) 면접시험 합격자 공고 및 서류 제출 안내",
       "author": "주현영",
       "date": "2026-12-08",
-      "views": "186",
+      "views": "307",
       "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14159180/artclView.do"
     },
     {
@@ -34,7 +155,7 @@
       "title": "'26-8차 해병대 전문군무경력관 및 일반임기제군무원 채용시험 계획 공고",
       "author": "주현영",
       "date": "2026-12-07",
-      "views": "260",
+      "views": "331",
       "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14158067/artclView.do"
     },
     {
@@ -45,7 +166,7 @@
       "title": "26-4차 국군수도병원 전문군무경력관 및 일반(한시)임기제 군무원 채용 면접시험 합격자 공고",
       "author": "장지연",
       "date": "2026-12-07",
-      "views": "172",
+      "views": "222",
       "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14157654/artclView.do"
     },
     {
@@ -56,7 +177,7 @@
       "title": "2026-6차 국군수도병원 주관 전문임기제 군무원(의사) 경력경쟁 채용",
       "author": "안지원",
       "date": "2026-12-07",
-      "views": "79",
+      "views": "94",
       "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14157571/artclView.do"
     },
     {
@@ -67,7 +188,7 @@
       "title": "국방부 법무정책협력담당 서류전형 합격자 및 면접시험 일정 공고",
       "author": "김다애",
       "date": "2026-12-04",
-      "views": "111",
+      "views": "118",
       "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14156653/artclView.do"
     },
     {
@@ -78,7 +199,7 @@
       "title": "국방부군사편찬연구소 주관 '26-1차 한시임기제(대체인력) 군무원 채용 공고",
       "author": "박성준",
       "date": "2026-12-04",
-      "views": "184",
+      "views": "208",
       "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14156483/artclView.do"
     },
     {
@@ -89,7 +210,7 @@
       "title": "'26-2차 성고충전문상담관 채용 서류전형 합격자 및 면접심사 계획 공고",
       "author": "심성호",
       "date": "2026-12-04",
-      "views": "284",
+      "views": "344",
       "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14156279/artclView.do"
     },
     {
@@ -100,7 +221,7 @@
       "title": "주스웨덴대사관 국방무관부 운전행정원 채용 재공고",
       "author": "이순화",
       "date": "2026-12-03",
-      "views": "211",
+      "views": "227",
       "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14155050/artclView.do"
     },
     {
@@ -111,7 +232,7 @@
       "title": "국방부 기간제근로자(사후검토분석관) 채용 서류전형 합격자 및 면접시험 계획 공고",
       "author": "정수민",
       "date": "2026-12-03",
-      "views": "169",
+      "views": "182",
       "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14154996/artclView.do"
     },
     {
@@ -122,7 +243,7 @@
       "title": "26-1차 국방방첩본부 기간제근로자 채용 공고",
       "author": "김소정",
       "date": "2026-12-02",
-      "views": "267",
+      "views": "295",
       "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14154536/artclView.do"
     },
     {
@@ -133,41 +254,8 @@
       "title": "’26-4,5차 합동참모본부 주관 기간제근로자 채용 재공고(수정)",
       "author": "오순근",
       "date": "2026-12-02",
-      "views": "267",
+      "views": "285",
       "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14154159/artclView.do"
-    },
-    {
-      "id": "mnd-7792",
-      "category": "국방부",
-      "category_code": "mnd",
-      "num": "7792",
-      "title": "’26-4,5차 합동참모본부 주관 기간제근로자 채용 재공고",
-      "author": "오순근",
-      "date": "2026-12-01",
-      "views": "214",
-      "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14153362/artclView.do"
-    },
-    {
-      "id": "mnd-7791",
-      "category": "국방부",
-      "category_code": "mnd",
-      "num": "7791",
-      "title": "2026년도 일반군무원 지역 인재 9급 수습직원 선발 시험 최종 합격자 명단 공고 및 후보자 등록 안내",
-      "author": "김홍주",
-      "date": "2026-12-01",
-      "views": "402",
-      "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14153186/artclView.do"
-    },
-    {
-      "id": "mnd-7790",
-      "category": "국방부",
-      "category_code": "mnd",
-      "num": "7790",
-      "title": "[국방정신전력원] '26-2차 정신전력연구원 채용 공고",
-      "author": "이강민",
-      "date": "2026-12-01",
-      "views": "381",
-      "link": "https://www.mnd.go.kr/bbs/mnd/26382/I_14153012/artclView.do"
     },
     {
       "id": "army-376",
@@ -177,7 +265,7 @@
       "title": "'26-3차 육군 전문군무경력관 및 일반임기제군무원 채용 최종 합격자 공고",
       "author": "육군관리자",
       "date": "2026-11-23",
-      "views": "1727",
+      "views": "1817",
       "link": "https://www.army.mil.kr/bbs/army/1/6663/artclView.do"
     },
     {
@@ -188,96 +276,8 @@
       "title": "[병장특진조사단] 26-12차 상병만기전역자 병장특별진급 심사 결과",
       "author": "육군관리자",
       "date": "2026-11-23",
-      "views": "768",
+      "views": "813",
       "link": "https://www.army.mil.kr/bbs/army/1/6662/artclView.do"
-    },
-    {
-      "id": "army-374",
-      "category": "육군",
-      "category_code": "army",
-      "num": "374",
-      "title": "제79회 예비전력관리 업무담당자 합격자 공고",
-      "author": "육군관리자",
-      "date": "2026-11-20",
-      "views": "1833",
-      "link": "https://www.army.mil.kr/bbs/army/1/6661/artclView.do"
-    },
-    {
-      "id": "army-373",
-      "category": "육군",
-      "category_code": "army",
-      "num": "373",
-      "title": "육군 '26-3기 임관시 장기복무 부사관 2차 평가(서류제출, 신체검사, 면접)일정 공고/안내",
-      "author": "육군관리자",
-      "date": "2026-11-11",
-      "views": "1485",
-      "link": "https://www.army.mil.kr/bbs/army/1/6648/artclView.do"
-    },
-    {
-      "id": "army-372",
-      "category": "육군",
-      "category_code": "army",
-      "num": "372",
-      "title": "26-4기 민간부사관(남,여군) 2차 평가 일정 공고/안내",
-      "author": "육군관리자",
-      "date": "2026-11-11",
-      "views": "1556",
-      "link": "https://www.army.mil.kr/bbs/army/1/6647/artclView.do"
-    },
-    {
-      "id": "army-371",
-      "category": "육군",
-      "category_code": "army",
-      "num": "371",
-      "title": "2026년 후반기 육군 일반군무원 경력경쟁채용 서류전형 합격자 발표 및 서류제출 안내",
-      "author": "육군관리자",
-      "date": "2026-11-09",
-      "views": "2156",
-      "link": "https://www.army.mil.kr/bbs/army/1/6645/artclView.do"
-    },
-    {
-      "id": "army-370",
-      "category": "육군",
-      "category_code": "army",
-      "num": "370",
-      "title": "'26-3기 예비역의 현역 재임용 최종선발 공고",
-      "author": "육군관리자",
-      "date": "2026-11-09",
-      "views": "739",
-      "link": "https://www.army.mil.kr/bbs/army/1/6644/artclView.do"
-    },
-    {
-      "id": "army-369",
-      "category": "육군",
-      "category_code": "army",
-      "num": "369",
-      "title": "'26년 군 가산복무지원금 지급대상 부사관(2년 가산) 최종 합격자 공고",
-      "author": "육군관리자",
-      "date": "2026-11-06",
-      "views": "588",
-      "link": "https://www.army.mil.kr/bbs/army/1/6641/artclView.do"
-    },
-    {
-      "id": "army-368",
-      "category": "육군",
-      "category_code": "army",
-      "num": "368",
-      "title": "'26년 군 가산복무지원금 지급대상 부사관(1년 가산) 최종 합격자 공고",
-      "author": "육군관리자",
-      "date": "2026-11-06",
-      "views": "395",
-      "link": "https://www.army.mil.kr/bbs/army/1/6640/artclView.do"
-    },
-    {
-      "id": "army-367",
-      "category": "육군",
-      "category_code": "army",
-      "num": "367",
-      "title": "제65회 BCTP 자격시험 공고",
-      "author": "육군관리자",
-      "date": "2026-11-04",
-      "views": "549",
-      "link": "https://www.army.mil.kr/bbs/army/1/6629/artclView.do"
     }
   ]
 }
